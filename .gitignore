@@ -1,0 +1,21 @@
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Временные файлы
+*.tmp
+*.log
+__pycache__/
+*.pyc
+
+# Виртуальные окружения
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Секреты
+*.env
+password.txt
