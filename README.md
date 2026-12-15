@@ -12,11 +12,12 @@
 
 ## Структура репозитория
 - docs/ - Версии пояснительной записки
-- scripts/ v3/ v4/ - Python-скрипты бенчмаркинга 
-- data
-  - /nodes.csv
-  - edges.csv
-  - graph_dump.sql - Граф, на котором проводились замеры
+- scripts/ - Версии python-скриптов бенчмаркинга 
+- data/
+  - graph/
+    - nodes.csv
+    - edges.csv
+    - graph_dump.sql - Граф, на котором проводились замеры
   - v3/ v4/ - Результаты замеров соответствующих версий
 - charts/
   - v3/ v4/ - Графики
@@ -27,7 +28,6 @@
 - cypher/
   - load_data.cypher
   - queries.cypher
-- docker/ - Команды запуска (см. раздел «Развёртывание Neo4j в Docker»)
 
 
 ## Данные и воспроизводимость
